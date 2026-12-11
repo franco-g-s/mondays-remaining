@@ -1,0 +1,30 @@
+{
+  "name": "mondays-remaining",
+  "version": "0.1.0",
+  "description": "Self-hosted life-in-weeks wallpapers for iPhone: a 100-year lock screen grid and a home screen that changes every Monday, picturing the share of your life lived.",
+  "type": "module",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "test": "node --test 'test/**/*.test.ts'",
+    "typecheck": "tsc --noEmit",
+    "gallery": "node scripts/gallery.ts"
+  },
+  "devDependencies": {
+    "@types/d3-contour": "^3.0.6",
+    "@types/d3-geo": "^3.1.1",
+    "@types/node": "^26.6.11",
+    "@types/topojson-client": "^3.1.5",
+    "d3-contour": "^4.0.3",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "d3-geo": "^3.1.2",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}

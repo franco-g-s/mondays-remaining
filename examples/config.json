@@ -1,0 +1,23 @@
+{
+  "birthDate": "1999-03-03",
+  "horizonYears": 100,
+  "usableYears": 75,
+  "defaultTimeZone": "Europe/Zurich",
+  "homeStaticImage": "examples/rabbit.png",
+  "port": 8080,
+  "skiWeeksPerWinter": 2,
+  "rabbit": {
+    "image": "examples/rabbit.png",
+    "slot": { "cx": 786.9, "cy": 1096.6, "rx": 81.0, "ry": 95.5, "rotation": -5.2, "textOffsetY": 0.0, "up": 3.5 }
+  },
+  "race": {
+    "caption": "if 100 years were a 70.3",
+    "segments": [
+      { "name": "swim", "km": 1.9, "minutes": 38, "gpx": "examples/race/swim.gpx" },
+      { "name": "T1", "minutes": 2 },
+      { "name": "bike", "km": 90, "minutes": 170, "gpx": "examples/race/bike-one-lap.gpx" },
+      { "name": "T2", "minutes": 2 },
+      { "name": "run", "km": 21.1, "minutes": 105, "gpx": "examples/race/run-one-lap.gpx" }
+    ]
+  }
+}
